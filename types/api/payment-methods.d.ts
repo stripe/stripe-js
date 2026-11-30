@@ -345,6 +345,20 @@ export namespace PaymentMethod {
        * (For tokenized numbers only.) The last four digits of the device account number.
        */
       dynamic_last4: string | null;
+
+      amex_express_checkout?: Wallet.AmexExpressCheckout;
+
+      apple_pay?: Wallet.ApplePay;
+
+      google_pay?: Wallet.GooglePay;
+
+      link?: Wallet.Link;
+
+      masterpass?: Wallet.Masterpass;
+
+      samsung_pay?: Wallet.SamsungPay;
+
+      visa_checkout?: Wallet.VisaCheckout;
     }
 
     export namespace Wallet {
@@ -356,6 +370,60 @@ export namespace PaymentMethod {
         | 'masterpass'
         | 'samsung_pay'
         | 'visa_checkout';
+
+      export interface AmexExpressCheckout {}
+
+      export interface ApplePay {}
+
+      export interface GooglePay {}
+
+      export interface Link {}
+
+      export interface Masterpass {
+        /**
+         * Owner's verified billing address. Values are verified or provided by the wallet directly (if supported) at the time of authorization or settlement. They cannot be set or mutated.
+         */
+        billing_address: Address | null;
+
+        /**
+         * Owner's verified email. Values are verified or provided by the wallet directly (if supported) at the time of authorization or settlement. They cannot be set or mutated.
+         */
+        email: string | null;
+
+        /**
+         * Owner's verified full name. Values are verified or provided by the wallet directly (if supported) at the time of authorization or settlement. They cannot be set or mutated.
+         */
+        name: string | null;
+
+        /**
+         * Owner's verified shipping address. Values are verified or provided by the wallet directly (if supported) at the time of authorization or settlement. They cannot be set or mutated.
+         */
+        shipping_address: Address | null;
+      }
+
+      export interface SamsungPay {}
+
+      export interface VisaCheckout {
+        /**
+         * Owner's verified billing address. Values are verified or provided by the wallet directly (if supported) at the time of authorization or settlement. They cannot be set or mutated.
+         */
+        billing_address: Address | null;
+
+        /**
+         * Owner's verified email. Values are verified or provided by the wallet directly (if supported) at the time of authorization or settlement. They cannot be set or mutated.
+         */
+        email: string | null;
+
+        /**
+         * Owner's verified full name. Values are verified or provided by the wallet directly (if supported) at the time of authorization or settlement. They cannot be set or mutated.
+         */
+        name: string | null;
+
+        /**
+         * Owner's verified shipping address. Values are verified or provided by the wallet directly (if supported) at the time of authorization or settlement. They cannot be set or mutated.
+         */
+        shipping_address: Address | null;
+      }
     }
   }
 

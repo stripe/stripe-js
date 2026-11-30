@@ -2668,6 +2668,9 @@ stripe
     const e = result.confirmationToken.use_stripe_sdk;
     const walletType: PaymentMethod.Card.Wallet.Type | undefined =
       result.confirmationToken.payment_method_preview.card?.wallet?.type;
+    const walletEmail: string | null | undefined =
+      result.confirmationToken.payment_method_preview.card?.wallet
+        ?.visa_checkout?.email;
   });
 
 stripe
