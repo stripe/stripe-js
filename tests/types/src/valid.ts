@@ -3711,6 +3711,7 @@ paymentRequest.on(
     console.log(selectedOption);
 
     e.updateWith({
+      status: 'success',
       total: {amount: 2, label: ''},
       shippingOptions: [
         {

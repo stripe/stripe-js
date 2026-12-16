@@ -758,6 +758,16 @@ paymentRequest.update({
   onBehalfOf: 'acct_123',
 });
 
+paymentRequest.on('shippingaddresschange', (event) => {
+  // @ts-expect-error: status is required when updating shipping details
+  event.updateWith({});
+});
+
+paymentRequest.on('shippingoptionchange', (event) => {
+  // @ts-expect-error: status is required when updating shipping details
+  event.updateWith({});
+});
+
 // @ts-expect-error: No overload matches this call
 elements.create('paymentMethodMessaging', {
   amount: 2000,
