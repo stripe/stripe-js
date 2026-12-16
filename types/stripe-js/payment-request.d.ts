@@ -497,7 +497,7 @@ export interface PaymentRequestUpdateDetails {
   /**
    * The browser uses this value to show an error message to the customer if they've taken an action that invalidates the payment request.
    */
-  status?: PaymentRequestUpdateDetailsStatus;
+  status: PaymentRequestUpdateDetailsStatus;
 
   /**
    * The new total amount, if applicable.
