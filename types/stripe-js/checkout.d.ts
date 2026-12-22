@@ -489,6 +489,8 @@ export type PaymentFormWalletButtonTheme = {
 export type StripeCheckoutFormOptions = {
   /**
    * The layout of the CheckoutForm.
+   * 
+   * 'compact' layout requires beta access. Contact [Stripe support](https://support.stripe.com/) for more information.
    */
   layout?: 'expanded' | 'compact';
 
